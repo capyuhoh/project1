@@ -1,0 +1,529 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+.section1 {
+    display: flex;
+    width: 100%;
+    height: 600px;
+    overflow: hidden;
+
+    .nav {
+        width: 100%;
+        height: 8vh;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        color: white;
+        position: fixed;
+        z-index: 15;
+
+        .title {
+            margin-left: 5%;
+            font-size: 35px;
+        }
+
+        a,
+        a:visited,
+        a:active {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .select {
+            width: 40%;
+            margin-right: 5%;
+            font-size: 18;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            .drop1 {
+                display: flex;
+                align-items: center;
+                height: 8vh;
+
+                .packageOptions {
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    position: fixed;
+                    top: 8vh;
+                    left: 0;
+                    width: 100vw;
+                    height: 400px;
+                    background-color: #f6f2ee;
+                    display: none;
+
+                    .regularOption {
+                        position: relative;
+                        margin: 0px 20px;
+                        height: 350px;
+                        width: 300px;
+                        border-radius: 15px;
+                        background-image: url(../../assets/images/Packages/02.png);
+                        background-color: rgba(0, 0, 0, 0.4);
+                        background-size: cover;
+                        background-blend-mode: darken;
+                        background-position: center;
+
+                        p {
+                            font-size: 30px;
+                            position: absolute;
+                            left: 10px;
+                            bottom: 10px;
+                        }
+                    }
+
+                    .premiumOption {
+                        position: relative;
+                        margin: 0px 20px;
+                        height: 350px;
+                        width: 300px;
+                        border-radius: 15px;
+                        background-image: url(../../assets/images/Packages/03.png);
+                        background-color: rgba(0, 0, 0, 0.4);
+                        background-size: cover;
+                        background-blend-mode: darken;
+                        background-position: center;
+
+                        p {
+                            font-size: 30px;
+                            position: absolute;
+                            left: 10px;
+                            bottom: 10px;
+                        }
+                    }
+
+                    .eventOption {
+                        position: relative;
+                        margin: 0px 20px;
+                        height: 350px;
+                        width: 300px;
+                        border-radius: 15px;
+                        background-image: url(../../assets/images/Packages/04.png);
+                        background-color: rgba(0, 0, 0, 0.4);
+                        background-blend-mode: darken;
+                        background-size: cover;
+                        background-position: center;
+                        object-fit: cover;
+
+                        p {
+                            font-size: 30px;
+                            position: absolute;
+                            left: 10px;
+                            bottom: 10px;
+                        }
+                    }
+                }
+            }
+
+            .drop1:hover .packageOptions {
+                display: flex;
+            }
+
+            .drop2 {
+                display: flex;
+                align-items: center;
+                height: 8vh;
+
+                .tourOptions {
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    position: fixed;
+                    top: 8vh;
+                    left: 0;
+                    width: 100vw;
+                    height: 400px;
+                    background-color: #f6f2ee;
+                    display: none;
+
+                    .oceanOption {
+                        position: relative;
+                        margin: 0px 20px;
+                        height: 350px;
+                        width: 300px;
+                        border-radius: 15px;
+                        background-image: url(../../assets/images/Destinations/04.png);
+                        background-color: rgba(0, 0, 0, 0.4);
+                        background-size: cover;
+                        background-blend-mode: darken;
+                        background-position: center;
+
+                        p {
+                            font-size: 30px;
+                            position: absolute;
+                            left: 10px;
+                            bottom: 10px;
+                        }
+                    }
+
+                    .jungleOption {
+                        position: relative;
+                        margin: 0px 20px;
+                        height: 350px;
+                        width: 300px;
+                        border-radius: 15px;
+                        background-image: url(../../assets/images/Destinations/05.png);
+                        background-color: rgba(0, 0, 0, 0.4);
+                        background-size: cover;
+                        background-blend-mode: darken;
+                        background-position: center;
+
+                        p {
+                            font-size: 30px;
+                            position: absolute;
+                            left: 10px;
+                            bottom: 10px;
+                        }
+                    }
+
+                    .islandOption {
+                        position: relative;
+                        margin: 0px 20px;
+                        height: 350px;
+                        width: 300px;
+                        border-radius: 15px;
+                        background-image: url(../../assets/images/Destinations/06.png);
+                        background-color: rgba(0, 0, 0, 0.4);
+                        background-blend-mode: darken;
+                        background-size: cover;
+                        background-position: center;
+                        object-fit: cover;
+
+                        p {
+                            font-size: 30px;
+                            position: absolute;
+                            left: 10px;
+                            bottom: 10px;
+                        }
+                    }
+                }
+            }
+
+            .drop2:hover .tourOptions {
+                display: flex;
+            }
+
+            button {
+                height: 40px;
+                width: 100px;
+                background-color: #2d464c;
+                border-radius: 10px;
+                border: 1px solid white;
+                color: white;
+            }
+        }
+    }
+
+    .section1Text {
+        margin-left: 5%;
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        color: #f6f2ee;
+
+        h1 {
+            width: 70%;
+            font-size: 50px;
+        }
+
+        p {
+            width: 75%;
+            margin: 25px 0;
+        }
+
+        button {
+            width: 120px;
+            height: 50px;
+            border-radius: 4px;
+            color: #f6f2ee;
+            border: 1px solid #f6f2ee;
+            background-color: #2d464c;
+        }
+    }
+
+    video {
+        width: 100%;
+        height: 600px;
+        position: absolute;
+        object-fit: cover;
+        filter: brightness(60%);
+        z-index: -1;
+    }
+}
+
+.section2 {
+    width: 100%;
+    display: flex;
+    height: auto;
+    position: relative;
+    flex-direction: column;
+    background-color: #f6f2ee;
+
+    .section2Text {
+        display: flex;
+        position: relative;
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+        margin-top: 5%;
+        justify-content: space-between;
+        color: #2d464c;
+        margin-bottom: 50px;
+
+        h2 {
+            width: 30%;
+        }
+
+        p {
+            width: 40%;
+        }
+    }
+
+    .section2Img {
+        width: 90%;
+        margin-left: auto;
+        margin-right: auto;
+        margin-bottom: 5%;
+
+        img {
+            width: 100%;
+            background-color: white;
+        }
+    }
+}
+
+.section3 {
+    width: 100%;
+    height: 600px;
+    background-image: url(../../assets/images/Destinations/03.png);
+    background-position: center;
+    background-size: cover;
+    color: #f6f2ee;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+
+    h2 {
+        font-size: 30px;
+    }
+}
+
+.section4 {
+    position: relative;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: #f6f2ee;
+    justify-content: center;
+
+    .section4Intro {
+        margin: 5% 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: #2d464c;
+
+        h2 {
+            font-size: 30px;
+            width: 50%;
+        }
+
+        p {
+            margin: 3% 0;
+        }
+    }
+
+    .section4ToursDescription {
+        margin: 0px 5%;
+        display: flex;
+        position: relative;
+        justify-content: space-between;
+        color: #f6f2ee;
+    }
+
+    h3 {
+        font-size: 40px;
+    }
+
+    p {
+        margin-top: 20px;
+        font-size: 20px;
+    }
+
+    .descriptionText {
+        position: absolute;
+        bottom: 0;
+        padding-bottom: 10px;
+
+        p {
+            display: none;
+        }
+    }
+
+    .oceanTours {
+        padding: 0% 2%;
+        width: 350px;
+        height: 700px;
+        border-radius: 5%;
+        background-image: url(../../assets/images/index/05.png);
+        background-color: rgba(0, 0, 0, 0.4);
+        background-blend-mode: darken;
+        background-size: cover;
+        position: relative;
+        transition: all 0.5s linear;
+    }
+
+    .oceanTours:hover {
+        width: 500px;
+    }
+
+    .oceanTours:hover p {
+        display: inline-block;
+    }
+
+    .jungleTours {
+        padding: 0% 2%;
+        width: 350px;
+        height: 700px;
+        border-radius: 5%;
+        background-image: url(../../assets/images/index/03.png);
+        background-color: rgba(0, 0, 0, 0.4);
+        background-blend-mode: darken;
+        background-size: cover;
+        position: relative;
+        transition: all 0.5s linear;
+
+        .price {
+            padding-top: 16px;
+
+        }
+    }
+
+    .jungleTours:hover {
+        width: 500px;
+    }
+
+    .jungleTours:hover p {
+        display: inline-block;
+        transition: all 1s;
+    }
+
+    .islandTours {
+        padding: 0% 2%;
+        width: 350px;
+        height: 700px;
+        border-radius: 5%;
+        background-image: url(../../assets/images/index/04.png);
+        background-color: rgba(0, 0, 0, 0.4);
+        background-blend-mode: darken;
+        background-size: cover;
+        position: relative;
+        transition: all 0.5s linear;
+    }
+
+    .islandTours:hover {
+        width: 500px;
+    }
+
+    .islandTours:hover p {
+        display: inline-block;
+    }
+
+}
+
+.section5 {
+    .updates {
+        display: flex;
+        position: relative;
+        width: 100%;
+        background-color: #f6f2ee;
+        color: #f6f2ee;
+
+        .updatesContainer {
+            display: flex;
+            margin: 5% auto;
+            width: 90%;
+            height: 500px;
+            flex-direction: column;
+            justify-content: center;
+            background-image: url(../../assets/images/index/16.png);
+            background-color: rgba(0, 0, 0, 0.6);
+            background-blend-mode: darken;
+            background-position: center;
+
+            h2 {
+                margin-left: 5%;
+                font-size: 40px;
+            }
+
+            p {
+                font-size: 18px;
+                margin: 10px 0px 10px 5%;
+            }
+
+            input {
+                margin-left: 5%;
+                width: 150px;
+                height: 50px;
+                display: inline;
+            }
+
+            button {
+                width: 120px;
+                height: 50px;
+                background-color: #2d464c;
+                color: #f6f2ee;
+                border: 1px solid #f6f2ee;
+                border-radius: 5%;
+            }
+        }
+    }
+}
+
+.footer {
+    width: 100%;
+    height: 300px;
+    background-color: #2d464c;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    color: #f6f2ee;
+    position: relative;
+
+    .top {
+        width: 90%;
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        .select {
+            position: relative;
+            display: flex;
+            justify-content: center;
+
+            p {
+                margin: 0px 10px;
+            }
+        }
+
+        .social {
+            display: flex;
+        }
+    }
+
+    hr.solid {
+        width: 90%;
+        border-top: 3px solid #f6f2ee;
+    }
+}

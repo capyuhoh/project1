@@ -1,0 +1,443 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+.nav {
+  width: 100%;
+  height: 8vh;
+  background-color: #2d464c;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  position: sticky;
+  z-index: 15;
+}
+.nav .title {
+  margin-left: 5%;
+  font-size: 35px;
+}
+.nav a,
+.nav a:visited,
+.nav a:active {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+.nav .select {
+  width: 40%;
+  margin-right: 5%;
+  font-size: 18;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nav .select .drop1 {
+  display: flex;
+  align-items: center;
+  height: 8vh;
+}
+.nav .select .drop1 .packageOptions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  top: 8vh;
+  left: 0;
+  width: 100vw;
+  height: 400px;
+  background-color: #f6f2ee;
+  display: none;
+}
+.nav .select .drop1 .packageOptions .regularOption {
+  position: relative;
+  margin: 0px 20px;
+  height: 350px;
+  width: 300px;
+  border-radius: 15px;
+  background-image: url(../../assets/images/Packages/02.png);
+  background-color: rgba(0, 0, 0, 0.4);
+  background-size: cover;
+  background-blend-mode: darken;
+  background-position: center;
+}
+.nav .select .drop1 .packageOptions .regularOption p {
+  font-size: 30px;
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+}
+.nav .select .drop1 .packageOptions .premiumOption {
+  position: relative;
+  margin: 0px 20px;
+  height: 350px;
+  width: 300px;
+  border-radius: 15px;
+  background-image: url(../../assets/images/Packages/03.png);
+  background-color: rgba(0, 0, 0, 0.4);
+  background-size: cover;
+  background-blend-mode: darken;
+  background-position: center;
+}
+.nav .select .drop1 .packageOptions .premiumOption p {
+  font-size: 30px;
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+}
+.nav .select .drop1 .packageOptions .eventOption {
+  position: relative;
+  margin: 0px 20px;
+  height: 350px;
+  width: 300px;
+  border-radius: 15px;
+  background-image: url(../../assets/images/Packages/04.png);
+  background-color: rgba(0, 0, 0, 0.4);
+  background-blend-mode: darken;
+  background-size: cover;
+  background-position: center;
+  object-fit: cover;
+}
+.nav .select .drop1 .packageOptions .eventOption p {
+  font-size: 30px;
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+}
+.nav .select .drop1:hover .packageOptions {
+  display: flex;
+}
+.nav .select .drop2 {
+  display: flex;
+  align-items: center;
+  height: 8vh;
+}
+.nav .select .drop2 .tourOptions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  top: 8vh;
+  left: 0;
+  width: 100vw;
+  height: 400px;
+  background-color: #f6f2ee;
+  display: none;
+}
+.nav .select .drop2 .tourOptions .oceanOption {
+  position: relative;
+  margin: 0px 20px;
+  height: 350px;
+  width: 300px;
+  border-radius: 15px;
+  background-image: url(../../assets/images/Destinations/04.png);
+  background-color: rgba(0, 0, 0, 0.4);
+  background-size: cover;
+  background-blend-mode: darken;
+  background-position: center;
+}
+.nav .select .drop2 .tourOptions .oceanOption p {
+  font-size: 30px;
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+}
+.nav .select .drop2 .tourOptions .jungleOption {
+  position: relative;
+  margin: 0px 20px;
+  height: 350px;
+  width: 300px;
+  border-radius: 15px;
+  background-image: url(../../assets/images/Destinations/05.png);
+  background-color: rgba(0, 0, 0, 0.4);
+  background-size: cover;
+  background-blend-mode: darken;
+  background-position: center;
+}
+.nav .select .drop2 .tourOptions .jungleOption p {
+  font-size: 30px;
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+}
+.nav .select .drop2 .tourOptions .islandOption {
+  position: relative;
+  margin: 0px 20px;
+  height: 350px;
+  width: 300px;
+  border-radius: 15px;
+  background-image: url(../../assets/images/Destinations/06.png);
+  background-color: rgba(0, 0, 0, 0.4);
+  background-blend-mode: darken;
+  background-size: cover;
+  background-position: center;
+  object-fit: cover;
+}
+.nav .select .drop2 .tourOptions .islandOption p {
+  font-size: 30px;
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+}
+.nav .select .drop2:hover .tourOptions {
+  display: flex;
+}
+.nav .select button {
+  height: 40px;
+  width: 100px;
+  background-color: #2d464c;
+  border-radius: 10px;
+  border: 1px solid white;
+  color: white;
+}
+.section1 {
+  display: flex;
+  position: relative;
+  width: 100%;
+  height: 600px;
+  background-image: url(../../assets/images/About\ us/01.png);
+  background-color: rgba(0, 0, 0, 0.4);
+  background-blend-mode: darken;
+  background-position: center;
+  background-size: cover;
+  color: #f6f2ee;
+}
+.section1 .section1Text {
+  margin: 0px 5%;
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  justify-content: center;
+}
+.section1 .section1Text .title {
+  margin-bottom: 3%;
+  font-size: 30px;
+}
+.section1 .section1Text .whoWeAreText {
+  margin-bottom: 3%;
+}
+.section1 .section1Text .whoWeAreButton button {
+  width: 120px;
+  height: 50px;
+  border-radius: 4px;
+  color: #f6f2ee;
+  border: 1px solid #f6f2ee;
+  background-color: #2d464c;
+}
+.section2 {
+  padding-top: 5%;
+  width: 100%;
+  height: auto;
+  display: flex;
+  position: relative;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f6f2ee;
+}
+.section2 .baliTravelText {
+  margin-left: 5%;
+  display: flex;
+  flex-direction: column;
+  color: #2d464c;
+}
+.section2 .baliTravelText h2 {
+  font-size: 50px;
+}
+.section2 .baliTravelText p {
+  width: 80%;
+  margin: 20px 0px;
+}
+.section2 .baliTravelImg {
+  margin: 5%;
+}
+.section2 .baliTravelImg img {
+  width: auto;
+  height: 900px;
+}
+.section3 {
+  padding: 5% 0px;
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  background-color: #f6f2ee;
+  padding-top: 50px;
+  color: #2d464c;
+}
+.section3 .meetTheTeam {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.section3 .meetTheTeam h2 {
+  font-size: 50px;
+}
+.section3 .meetTheTeam p {
+  margin-bottom: 20px;
+}
+.section3 .meetTheTeam img {
+  width: 500px;
+  height: auto;
+}
+.section3 .meetTheTeam .meetTheTeamText {
+  margin: 20px 0px;
+  width: 40%;
+  text-align: center;
+}
+.section3 .meetTheTeam .meetTheTeamImg {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.section3 .meetTheTeam .meetTheTeamImgRow {
+  width: 90%;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+}
+.section3 .meetTheTeam .meetTheTeamImgRow h2 {
+  font-size: 30px;
+}
+.section3 .meetTheTeam .meetTheTeamImgRow2 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.section3 .meetTheTeam .meetTheTeamImgRow2 h2 {
+  font-size: 30px;
+}
+.section4 {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #f6f2ee;
+  color: #2d464c;
+}
+.section4 .philosophyHeader {
+  width: 50%;
+}
+.section4 .philosophyHeader h2 {
+  font-size: 50px;
+  text-align: center;
+}
+.section4 .philosophyText {
+  width: 50%;
+}
+.section4 .philosophyText p {
+  margin: 20px 0px;
+}
+.section4 .philosophyImg {
+  margin: 2% 0px;
+  width: 90%;
+}
+.section4 .philosophyImg img {
+  width: 100%;
+  height: auto;
+}
+.section5 {
+  padding-bottom: 10%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #f6f2ee;
+  color: #2d464c;
+}
+.section5 .additionalServicesHeader h2 {
+  font-size: 50px;
+}
+.section5 .additionalServicesText {
+  width: 50%;
+}
+.section5 .additionalServicesText p {
+  margin: 20px 0px;
+}
+.section6 {
+  padding: 0 5%;
+  display: flex;
+  justify-content: space-between;
+  background-color: #f6f2ee;
+  color: #2d464c;
+}
+.section6 .contactUsHeader {
+  display: flex;
+  flex-direction: column;
+}
+.section6 .contactUsHeader h2 {
+  font-size: 50px;
+  margin-bottom: 20px;
+}
+.section6 .contactUsHeader p {
+  margin-bottom: 40px;
+}
+.section6 .contactUsHeader .social {
+  display: flex;
+  flex-direction: column;
+}
+.section6 .contactUsHeader .social a {
+  color: #2d464c;
+}
+.section6 .contactUsHeader .social .icon {
+  display: flex;
+  align-items: center;
+}
+.section6 .contactUsHeader .social .icon .iconImg {
+  margin-right: 20px;
+}
+.section6 .contactInput {
+  display: flex;
+  flex-direction: column;
+}
+.section6 .contactInput p {
+  font-size: 20px;
+  margin: 15px 0px;
+}
+.section6 .contactInput input {
+  width: 800px;
+  height: 35px;
+}
+.section6 .contactInput .message input {
+  height: 50px;
+}
+.section6 .contactInput button {
+  margin: 30px 0px;
+  background-color: #2d464c;
+  width: 120px;
+  height: 50px;
+  color: #f6f2ee;
+  border: 1px solid #f6f2ee;
+  border-radius: 4px;
+}
+.footer {
+  width: 100%;
+  height: 300px;
+  background-color: #2d464c;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  color: #f6f2ee;
+  position: relative;
+}
+.footer .top {
+  width: 90%;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer .top .select {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+.footer .top .select p {
+  margin: 0px 10px;
+}
+.footer .top .social {
+  display: flex;
+}
+.footer hr.solid {
+  width: 90%;
+  border-top: 3px solid #f6f2ee;
+}

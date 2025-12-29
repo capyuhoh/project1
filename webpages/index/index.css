@@ -1,0 +1,610 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+.nav {
+  width: 100%;
+  height: 8vh;
+  background-color: #2d464c;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: white;
+  position: sticky;
+  z-index: 15;
+}
+.nav .title {
+  margin-left: 5%;
+  font-size: 35px;
+}
+.nav a,
+.nav a:visited,
+.nav a:active {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+.nav .select {
+  width: 40%;
+  margin-right: 5%;
+  font-size: 18;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nav .select .drop1 {
+  display: flex;
+  align-items: center;
+  height: 8vh;
+}
+.nav .select .drop1 .packageOptions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  top: 8vh;
+  left: 0;
+  width: 100vw;
+  height: 400px;
+  background-color: #f6f2ee;
+  display: none;
+}
+.nav .select .drop1 .packageOptions .regularOption {
+  position: relative;
+  margin: 0px 20px;
+  height: 350px;
+  width: 300px;
+  border-radius: 15px;
+  background-image: url(../../assets/images/Packages/02.png);
+  background-color: rgba(0, 0, 0, 0.4);
+  background-size: cover;
+  background-blend-mode: darken;
+  background-position: center;
+}
+.nav .select .drop1 .packageOptions .regularOption p {
+  font-size: 30px;
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+}
+.nav .select .drop1 .packageOptions .premiumOption {
+  position: relative;
+  margin: 0px 20px;
+  height: 350px;
+  width: 300px;
+  border-radius: 15px;
+  background-image: url(../../assets/images/Packages/03.png);
+  background-color: rgba(0, 0, 0, 0.4);
+  background-size: cover;
+  background-blend-mode: darken;
+  background-position: center;
+}
+.nav .select .drop1 .packageOptions .premiumOption p {
+  font-size: 30px;
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+}
+.nav .select .drop1 .packageOptions .eventOption {
+  position: relative;
+  margin: 0px 20px;
+  height: 350px;
+  width: 300px;
+  border-radius: 15px;
+  background-image: url(../../assets/images/Packages/04.png);
+  background-color: rgba(0, 0, 0, 0.4);
+  background-blend-mode: darken;
+  background-size: cover;
+  background-position: center;
+  object-fit: cover;
+}
+.nav .select .drop1 .packageOptions .eventOption p {
+  font-size: 30px;
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+}
+.nav .select .drop1:hover .packageOptions {
+  display: flex;
+}
+.nav .select .drop2 {
+  display: flex;
+  align-items: center;
+  height: 8vh;
+}
+.nav .select .drop2 .tourOptions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: fixed;
+  top: 8vh;
+  left: 0;
+  width: 100vw;
+  height: 400px;
+  background-color: #f6f2ee;
+  display: none;
+}
+.nav .select .drop2 .tourOptions .oceanOption {
+  position: relative;
+  margin: 0px 20px;
+  height: 350px;
+  width: 300px;
+  border-radius: 15px;
+  background-image: url(../../assets/images/Destinations/04.png);
+  background-color: rgba(0, 0, 0, 0.4);
+  background-size: cover;
+  background-blend-mode: darken;
+  background-position: center;
+}
+.nav .select .drop2 .tourOptions .oceanOption p {
+  font-size: 30px;
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+}
+.nav .select .drop2 .tourOptions .jungleOption {
+  position: relative;
+  margin: 0px 20px;
+  height: 350px;
+  width: 300px;
+  border-radius: 15px;
+  background-image: url(../../assets/images/Destinations/05.png);
+  background-color: rgba(0, 0, 0, 0.4);
+  background-size: cover;
+  background-blend-mode: darken;
+  background-position: center;
+}
+.nav .select .drop2 .tourOptions .jungleOption p {
+  font-size: 30px;
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+}
+.nav .select .drop2 .tourOptions .islandOption {
+  position: relative;
+  margin: 0px 20px;
+  height: 350px;
+  width: 300px;
+  border-radius: 15px;
+  background-image: url(../../assets/images/Destinations/06.png);
+  background-color: rgba(0, 0, 0, 0.4);
+  background-blend-mode: darken;
+  background-size: cover;
+  background-position: center;
+  object-fit: cover;
+}
+.nav .select .drop2 .tourOptions .islandOption p {
+  font-size: 30px;
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+}
+.nav .select .drop2:hover .tourOptions {
+  display: flex;
+}
+.nav .select button {
+  height: 40px;
+  width: 100px;
+  background-color: #2d464c;
+  border-radius: 10px;
+  border: 1px solid white;
+  color: white;
+}
+.section1 {
+  width: 100%;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  color: white;
+  overflow: hidden;
+}
+.section1 .bali1 {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  position: absolute;
+  z-index: -1;
+  filter: brightness(60%);
+}
+.section1 .message {
+  display: flex;
+  flex-direction: column;
+}
+.section1 .message .p1 {
+  align-self: flex-start;
+}
+.section1 .message .p2 {
+  font-size: 100px;
+}
+.section1 .message .p3 {
+  align-self: flex-end;
+}
+.section2 .section2Intro {
+  width: 100%;
+  height: 30vh;
+  display: flex;
+  position: relative;
+  text-align: center;
+  justify-content: space-evenly;
+  flex-direction: column;
+}
+.section2 .section2Intro .discover {
+  font-size: 40px;
+}
+.section2 .section2Intro p {
+  margin: 0 50px;
+}
+.section2 .section2ToursDescription {
+  margin: 0px 5%;
+  display: flex;
+  position: relative;
+  justify-content: space-between;
+  color: #f6f2ee;
+}
+.section2 h3 {
+  font-size: 40px;
+}
+.section2 p {
+  margin-top: 20px;
+  font-size: 20px;
+}
+.section2 .descriptionText {
+  position: absolute;
+  bottom: 0;
+  padding-bottom: 10px;
+}
+.section2 .descriptionText p {
+  display: none;
+}
+.section2 .oceanTours {
+  padding: 0% 2%;
+  width: 350px;
+  height: 700px;
+  border-radius: 5%;
+  background-image: url(../../assets/images/index/05.png);
+  background-color: rgba(0, 0, 0, 0.4);
+  background-blend-mode: darken;
+  background-size: cover;
+  position: relative;
+  transition: all 0.5s linear;
+}
+.section2 .oceanTours:hover {
+  width: 500px;
+}
+.section2 .oceanTours:hover p {
+  display: inline-block;
+}
+.section2 .jungleTours {
+  padding: 0% 2%;
+  width: 350px;
+  height: 700px;
+  border-radius: 5%;
+  background-image: url(../../assets/images/index/03.png);
+  background-color: rgba(0, 0, 0, 0.4);
+  background-blend-mode: darken;
+  background-size: cover;
+  position: relative;
+  transition: all 0.5s linear;
+}
+.section2 .jungleTours .price {
+  padding-top: 16px;
+}
+.section2 .jungleTours:hover {
+  width: 500px;
+}
+.section2 .jungleTours:hover p {
+  display: inline-block;
+  transition: all 1s;
+}
+.section2 .islandTours {
+  padding: 0% 2%;
+  width: 350px;
+  height: 700px;
+  border-radius: 5%;
+  background-image: url(../../assets/images/index/04.png);
+  background-color: rgba(0, 0, 0, 0.4);
+  background-blend-mode: darken;
+  background-size: cover;
+  position: relative;
+  transition: all 0.5s linear;
+}
+.section2 .islandTours:hover {
+  width: 500px;
+}
+.section2 .islandTours:hover p {
+  display: inline-block;
+}
+.section3 {
+  margin-top: 5%;
+  display: flex;
+  position: relative;
+  width: 100%;
+  height: 700px;
+  background-image: url(../../assets/images/index/19.jpg);
+  background-repeat: no-repeat;
+  background-color: rgba(0, 0, 0, 0.4);
+  background-blend-mode: darken;
+  background-position: center;
+  background-size: cover;
+  justify-content: center;
+  align-items: center;
+  color: #f6f2ee;
+  font-size: 50px;
+}
+.section4 {
+  width: 100%;
+  background-color: #f6f2ee;
+  display: flex;
+  justify-content: space-between;
+}
+.section4 .adventureText {
+  margin-left: 5%;
+}
+.section4 h2 {
+  margin: 75px auto;
+  margin-bottom: 20px;
+  font-size: 50px;
+}
+.section4 ul {
+  margin: 5%;
+  padding-left: 10%;
+}
+.section4 button {
+  margin: 30px 0px;
+  width: 150px;
+  height: 50px;
+  font-size: 20px;
+  font-weight: 500;
+  background-color: #f6f2ee;
+  border-radius: 5px;
+}
+.section4 .adventureImg {
+  margin-right: 5%;
+}
+.section4 img {
+  margin: 75px auto;
+  width: 500px;
+  height: 750px;
+}
+.section5 {
+  width: 100%;
+  height: 90vh;
+  display: flex;
+  flex-direction: column;
+  background-image: url(../../assets/images/index/08.png);
+  background-color: rgba(0, 0, 0, 0.4);
+  background-blend-mode: darken;
+  background-size: auto;
+  color: #f6f2ee;
+  justify-content: center;
+}
+.section5 .showBaliText {
+  padding-left: 5%;
+}
+.section5 h2 {
+  font-size: 60px;
+}
+.section5 .description {
+  font-size: 18px;
+}
+.section5 .destinationsButton {
+  margin: 20px 0px;
+  height: 50px;
+  width: 120px;
+  background-color: #2d464c;
+  border-style: none;
+  color: #f6f2ee;
+}
+.section6 {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  background-color: #f6f2ee;
+  color: #2d464c;
+}
+.section6 .whyText {
+  display: flex;
+  justify-content: space-between;
+  margin: 5% 5%;
+  position: relative;
+}
+.section6 .whyText .whyText1 {
+  font-size: 40px;
+}
+.section6 .whyText .whyText2 {
+  width: 40%;
+}
+.section6 .whyText .whyText2 p {
+  font-size: 18px;
+}
+.section6 .whyText .whyText2 .buttons {
+  margin: 10px 0px;
+}
+.section6 .whyText .whyText2 .buttons button {
+  width: 100px;
+  height: 40px;
+  margin: 10px 0px;
+  border-radius: 5px;
+  border-style: none;
+}
+.section6 .whyText .whyText2 .buttons .b1 {
+  background-color: #2d464c;
+  color: white;
+  margin-right: 5px;
+}
+.section6 .whyText .whyText2 .buttons .b2 {
+  border: solid #2d464c;
+  color: #2d464c;
+}
+.section6 .whyImg {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 8vh;
+}
+.section6 .whyImg img {
+  width: 90%;
+}
+.section6 .review {
+  display: flex;
+  justify-content: space-between;
+  margin: 0px 5%;
+}
+.section6 .review .reviewImg {
+  width: 700px;
+  height: 700px;
+}
+.section6 .review .reviewImg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.section6 .review .reviewText {
+  display: flex;
+  flex-direction: column;
+  width: 40%;
+  color: black;
+  justify-content: center;
+}
+.section6 .review .reviewText p {
+  font-size: 18px;
+  margin: 3% 0px;
+}
+.section6 .review .reviewText h4 {
+  font-size: 20px;
+  margin: 3% 0px;
+}
+.section6 .contact {
+  margin-top: 5%;
+  width: 100%;
+  display: flex;
+  position: relative;
+  justify-content: space-around;
+}
+.section6 .contact a {
+  color: inherit;
+}
+.section6 .contact .email {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+}
+.section6 .contact .phone {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+}
+.section6 .contact .address {
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+}
+.section6 .instagram {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.section6 .instagram h2 {
+  margin: 5% 0px;
+  font-size: 50px;
+}
+.section6 .instagram .instaImg {
+  display: flex;
+  justify-content: center;
+}
+.section6 .instagram .instaImg .imgContainer {
+  width: 30%;
+  height: 500px;
+}
+.section6 .instagram .instaImg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.section6 .updates {
+  display: flex;
+  position: relative;
+  width: 100%;
+  background-color: #f6f2ee;
+  color: #f6f2ee;
+}
+.section6 .updates .updatesContainer {
+  display: flex;
+  margin: 5% auto;
+  width: 90%;
+  height: 500px;
+  flex-direction: column;
+  justify-content: center;
+  background-image: url(../../assets/images/index/16.png);
+  background-color: rgba(0, 0, 0, 0.6);
+  background-blend-mode: darken;
+  background-position: center;
+}
+.section6 .updates .updatesContainer h2 {
+  margin-left: 5%;
+  font-size: 40px;
+}
+.section6 .updates .updatesContainer p {
+  font-size: 18px;
+  margin: 10px 0px 10px 5%;
+}
+.section6 .updates .updatesContainer input {
+  margin-left: 5%;
+  width: 150px;
+  height: 50px;
+  display: inline;
+}
+.section6 .updates .updatesContainer button {
+  width: 120px;
+  height: 50px;
+  background-color: #2d464c;
+  color: #f6f2ee;
+  border: 1px solid #f6f2ee;
+  border-radius: 5%;
+}
+.footer {
+  width: 100%;
+  height: 300px;
+  background-color: #2d464c;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  color: #f6f2ee;
+  position: relative;
+}
+.footer .top {
+  width: 90%;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.footer .top .select {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+.footer .top .select p {
+  margin: 0px 10px;
+}
+.footer .top .social {
+  display: flex;
+}
+.footer hr.solid {
+  width: 90%;
+  border-top: 3px solid #f6f2ee;
+}

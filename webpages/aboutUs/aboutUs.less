@@ -1,0 +1,501 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+
+.nav{
+    width: 100%;
+    height: 8vh;
+    background-color: #2d464c;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    position: sticky;
+    z-index: 15;
+
+    .title{
+        margin-left: 5%;
+        font-size: 35px;
+    }
+    
+    a, a:visited, a:active {
+        text-decoration: none;
+        color: inherit;
+        display: block;
+    }
+
+    .select {
+        width: 40%;
+        margin-right: 5%;
+        font-size: 18;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        .drop1 {
+            display: flex;
+            align-items: center;
+            height: 8vh;
+            .packageOptions {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                position: fixed;
+                top: 8vh;
+                left: 0;
+                width: 100vw;
+                height: 400px;
+                background-color: #f6f2ee;
+                display: none;
+
+                .regularOption {
+                    position: relative;
+                    margin: 0px 20px;
+                    height: 350px;
+                    width: 300px;
+                    border-radius: 15px;
+                    background-image: url(../../assets/images/Packages/02.png);
+                    background-color: rgba(0,0,0,0.4);
+                    background-size: cover;
+                    background-blend-mode: darken;
+                    background-position: center;
+                    p {
+                        font-size: 30px;
+                        position: absolute;
+                        left: 10px;
+                        bottom: 10px;
+                    }
+                }
+                .premiumOption {
+                    position: relative;
+                    margin: 0px 20px;
+                    height: 350px;
+                    width: 300px;
+                    border-radius: 15px;
+                    background-image: url(../../assets/images/Packages/03.png);
+                    background-color: rgba(0,0,0,0.4);
+                    background-size: cover;
+                    background-blend-mode: darken;
+                    background-position: center;
+                    p {
+                        font-size: 30px;
+                        position: absolute;
+                        left: 10px;
+                        bottom: 10px;
+                    }
+                }
+                .eventOption {
+                    position: relative;
+                    margin: 0px 20px;
+                    height: 350px;
+                    width: 300px;
+                    border-radius: 15px;
+                    background-image: url(../../assets/images/Packages/04.png);
+                    background-color: rgba(0,0,0,0.4);
+                    background-blend-mode: darken;
+                    background-size: cover;
+                    background-position: center;
+                    object-fit: cover;
+
+                    p {
+                        font-size: 30px;
+                        position: absolute;
+                        left: 10px;
+                        bottom: 10px;
+                    }
+                }
+            }
+        }
+
+        .drop1:hover .packageOptions {
+            display: flex;
+        }
+
+        .drop2 {
+            display: flex;
+            align-items: center;
+            height: 8vh;
+            .tourOptions {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                position: fixed;
+                top: 8vh;
+                left: 0;
+                width: 100vw;
+                height: 400px;
+                background-color: #f6f2ee;
+                display: none;
+
+                .oceanOption {
+                    position: relative;
+                    margin: 0px 20px;
+                    height: 350px;
+                    width: 300px;
+                    border-radius: 15px;
+                    background-image: url(../../assets/images/Destinations/04.png);
+                    background-color: rgba(0,0,0,0.4);
+                    background-size: cover;
+                    background-blend-mode: darken;
+                    background-position: center;
+                    p {
+                        font-size: 30px;
+                        position: absolute;
+                        left: 10px;
+                        bottom: 10px;
+                    }
+                }
+                .jungleOption {
+                    position: relative;
+                    margin: 0px 20px;
+                    height: 350px;
+                    width: 300px;
+                    border-radius: 15px;
+                    background-image: url(../../assets/images/Destinations/05.png);
+                    background-color: rgba(0,0,0,0.4);
+                    background-size: cover;
+                    background-blend-mode: darken;
+                    background-position: center;
+                    p {
+                        font-size: 30px;
+                        position: absolute;
+                        left: 10px;
+                        bottom: 10px;
+                    }
+                }
+                .islandOption {
+                    position: relative;
+                    margin: 0px 20px;
+                    height: 350px;
+                    width: 300px;
+                    border-radius: 15px;
+                    background-image: url(../../assets/images/Destinations/06.png);
+                    background-color: rgba(0,0,0,0.4);
+                    background-blend-mode: darken;
+                    background-size: cover;
+                    background-position: center;
+                    object-fit: cover;
+
+                    p {
+                        font-size: 30px;
+                        position: absolute;
+                        left: 10px;
+                        bottom: 10px;
+                    }
+                }
+            }
+        }
+        .drop2:hover .tourOptions {
+            display: flex;
+        }
+        button {
+            height: 40px;
+            width: 100px;
+            background-color: #2d464c;
+            border-radius: 10px;
+            border: 1px solid white;
+            color: white;
+        }
+    }
+}
+
+.section1 {
+    display: flex;
+    position: relative;
+    width: 100%;
+    height: 600px;
+    background-image: url(../../assets/images/About\ us/01.png);
+    background-color: rgba(0, 0, 0, 0.4);
+    background-blend-mode: darken;
+    background-position: center;
+    background-size: cover;
+    color: #f6f2ee;
+
+    .section1Text {
+        margin: 0px 5%;
+        display: flex;
+        position: relative;
+        flex-direction: column;
+        justify-content: center;
+
+        .title {
+            margin-bottom: 3%;
+            font-size: 30px;
+        }
+        .whoWeAreText {
+            margin-bottom: 3%;
+        }
+
+        .whoWeAreButton {
+            button {
+                width: 120px;
+                height: 50px;
+                border-radius: 4px;
+                color: #f6f2ee;
+                border: 1px solid #f6f2ee;
+                background-color: #2d464c;
+            }
+        }
+    }
+
+}
+
+.section2 {
+    padding-top: 5%;
+    width: 100%;
+    height: auto;
+    display: flex;
+    position: relative;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #f6f2ee;
+
+    .baliTravelText {
+        margin-left: 5%;
+        display: flex;
+        flex-direction: column;
+        color: #2d464c;
+        h2 {
+            font-size: 50px;
+        }
+
+        p {
+            width: 80%;
+            margin: 20px 0px;
+        }
+
+    }
+    .baliTravelImg {
+        margin: 5%;
+        img {
+            width: auto;
+            height: 900px;
+        }
+    }
+}
+
+.section3 {
+    padding: 5% 0px;
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    background-color: #f6f2ee;
+    padding-top: 50px;
+    color: #2d464c;
+
+    .meetTheTeam {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+
+        h2 {
+            font-size: 50px;
+        }
+
+        p {
+            margin-bottom: 20px;
+        }
+
+        img {
+            width: 500px;
+            height: auto;
+        } 
+
+        .meetTheTeamText {
+            margin: 20px 0px;
+            width: 40%;
+            text-align: center;
+        }
+
+        .meetTheTeamImg {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+            }
+
+        .meetTheTeamImgRow {
+            width: 90%;
+            position: relative;
+            display: flex;
+            justify-content: space-between;
+
+            h2 {
+                font-size: 30px;
+            }
+        }
+
+        .meetTheTeamImgRow2 {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            h2 {
+                font-size: 30px;
+            }
+        }
+
+    }
+}
+
+.section4 {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #f6f2ee;
+    color: #2d464c;
+
+    .philosophyHeader {
+        width: 50%;
+        h2 {
+            font-size: 50px;
+            text-align: center;
+        }
+    }
+
+    .philosophyText {
+        width: 50%;
+
+        p {
+        margin: 20px 0px;
+        }
+    }
+
+    .philosophyImg {
+        margin: 2% 0px;
+        width: 90%;
+        img {
+            width: 100%;
+            height: auto;
+        }
+    }
+
+
+}
+
+.section5 {
+    padding-bottom: 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #f6f2ee;
+    color: #2d464c;
+    
+    .additionalServicesHeader {
+        h2 {
+            font-size: 50px;
+        }
+    }   
+
+    .additionalServicesText {
+        width: 50%;
+        
+        p {
+            margin: 20px 0px;
+        }
+    }
+}
+
+.section6 {
+    padding: 0 5%;
+    display: flex;
+    justify-content: space-between;
+    background-color: #f6f2ee;
+    color: #2d464c;
+
+    .contactUsHeader {
+        display: flex;
+        flex-direction: column;
+        h2 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+        p {
+            margin-bottom: 40px;
+        }
+
+        .social {
+            display: flex;
+            flex-direction: column;
+            a {
+                color: #2d464c;
+            }
+            .icon {
+                display: flex;
+                align-items: center;
+                .iconImg {
+                    margin-right: 20px;
+                }
+            }
+        }
+    }
+
+    .contactInput {
+        display: flex;
+        flex-direction: column;
+
+        p {
+            font-size: 20px;
+            margin: 15px 0px;
+        }
+
+        input {
+            width: 800px;
+            height: 35px;
+        }
+
+        .message {
+            input {
+                height: 50px;
+            }
+        }
+
+        button {
+            margin: 30px 0px;
+            background-color: #2d464c;
+            width: 120px;
+            height: 50px;
+            color: #f6f2ee;
+            border: 1px solid #f6f2ee;
+            border-radius: 4px;
+        }
+    }
+}
+
+.footer {
+    width: 100%;
+    height: 300px;
+    background-color: #2d464c;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    color: #f6f2ee;
+    position: relative;
+
+    .top {
+        width: 90%;
+        position: relative;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        .select {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            p {
+                margin: 0px 10px;
+            }
+        }
+        .social {
+            display: flex;
+        }
+    }
+    hr.solid {
+        width: 90%;
+        border-top: 3px solid #f6f2ee;
+    }
+}
+

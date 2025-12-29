@@ -1,0 +1,280 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+.nav{
+    width: 100%;
+    height: 8vh;
+    background-color:#f6f2ee;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color:#2d464c;
+    position: sticky;
+    z-index: 15;
+
+    .title{
+        margin-left: 5%;
+        font-size: 35px;
+    }
+    
+    a, a:visited, a:active {
+        text-decoration: none;
+        color: inherit;
+        display: block;
+    }
+
+    .select {
+        width: 40%;
+        margin-right: 5%;
+        font-size: 18;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+
+        .drop1 {
+            display: flex;
+            align-items: center;
+            height: 8vh;
+            .packageOptions {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                position: fixed;
+                top: 8vh;
+                left: 0;
+                width: 100vw;
+                height: 400px;
+                background-color: #f6f2ee;
+                display: none;
+
+                .regularOption {
+                    position: relative;
+                    margin: 0px 20px;
+                    height: 350px;
+                    width: 300px;
+                    border-radius: 15px;
+                    background-image: url(../../assets/images/Packages/02.png);
+                    background-color: rgba(0,0,0,0.4);
+                    background-size: cover;
+                    background-blend-mode: darken;
+                    background-position: center;
+                    p {
+                        font-size: 30px;
+                        position: absolute;
+                        left: 10px;
+                        bottom: 10px;
+                    }
+                }
+                .premiumOption {
+                    position: relative;
+                    margin: 0px 20px;
+                    height: 350px;
+                    width: 300px;
+                    border-radius: 15px;
+                    background-image: url(../../assets/images/Packages/03.png);
+                    background-color: rgba(0,0,0,0.4);
+                    background-size: cover;
+                    background-blend-mode: darken;
+                    background-position: center;
+                    p {
+                        font-size: 30px;
+                        position: absolute;
+                        left: 10px;
+                        bottom: 10px;
+                    }
+                }
+                .eventOption {
+                    position: relative;
+                    margin: 0px 20px;
+                    height: 350px;
+                    width: 300px;
+                    border-radius: 15px;
+                    background-image: url(../../assets/images/Packages/04.png);
+                    background-color: rgba(0,0,0,0.4);
+                    background-blend-mode: darken;
+                    background-size: cover;
+                    background-position: center;
+                    object-fit: cover;
+
+                    p {
+                        font-size: 30px;
+                        position: absolute;
+                        left: 10px;
+                        bottom: 10px;
+                    }
+                }
+            }
+        }
+
+        .drop1:hover .packageOptions {
+            display: flex;
+        }
+
+        .drop2 {
+            display: flex;
+            align-items: center;
+            height: 8vh;
+            .tourOptions {
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                position: fixed;
+                top: 8vh;
+                left: 0;
+                width: 100vw;
+                height: 400px;
+                background-color: #f6f2ee;
+                display: none;
+
+                .oceanOption {
+                    position: relative;
+                    margin: 0px 20px;
+                    height: 350px;
+                    width: 300px;
+                    border-radius: 15px;
+                    background-image: url(../../assets/images/Destinations/04.png);
+                    background-color: rgba(0,0,0,0.4);
+                    background-size: cover;
+                    background-blend-mode: darken;
+                    background-position: center;
+                    p {
+                        font-size: 30px;
+                        position: absolute;
+                        left: 10px;
+                        bottom: 10px;
+                    }
+                }
+                .jungleOption {
+                    position: relative;
+                    margin: 0px 20px;
+                    height: 350px;
+                    width: 300px;
+                    border-radius: 15px;
+                    background-image: url(../../assets/images/Destinations/05.png);
+                    background-color: rgba(0,0,0,0.4);
+                    background-size: cover;
+                    background-blend-mode: darken;
+                    background-position: center;
+                    p {
+                        font-size: 30px;
+                        position: absolute;
+                        left: 10px;
+                        bottom: 10px;
+                    }
+                }
+                .islandOption {
+                    position: relative;
+                    margin: 0px 20px;
+                    height: 350px;
+                    width: 300px;
+                    border-radius: 15px;
+                    background-image: url(../../assets/images/Destinations/06.png);
+                    background-color: rgba(0,0,0,0.4);
+                    background-blend-mode: darken;
+                    background-size: cover;
+                    background-position: center;
+                    object-fit: cover;
+
+                    p {
+                        font-size: 30px;
+                        position: absolute;
+                        left: 10px;
+                        bottom: 10px;
+                    }
+                }
+            }
+        }
+        .drop2:hover .tourOptions {
+            display: flex;
+        }
+        button {
+            height: 40px;
+            width: 100px;
+            background-color: #2d464c;
+            border-radius: 10px;
+            border: 1px solid white;
+            color: white;
+        }
+    }
+}
+
+.section1 {
+  background-color: #f6f2ee;
+  color: #2d464c;
+  display: flex;
+  position: relative;
+  flex-direction: column;
+  align-items: center;
+
+  h1 {
+    font-size: 50px;
+    margin: 30px 0px;
+  }
+
+  p {
+    margin-bottom: 50px;
+  }
+
+  .blogPostsGallery {
+    width: 90%;
+
+    .blogPosts {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      .blog {
+        width: 400px;
+        height: 500px;
+        display: flex;
+        flex-direction: column;
+        .blogPostImg {
+          img {
+            width: 400px;
+            height: 350px;
+            object-fit: cover;
+          }
+        }
+        .blogPostTitle {
+          margin: 15px 0px;
+        }
+      }
+    }
+  }
+}
+
+.footer {
+  width: 100%;
+  height: 300px;
+  background-color: #2d464c;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-evenly;
+  color: #f6f2ee;
+  position: relative;
+
+  .top {
+    width: 90%;
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    .select {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      p {
+        margin: 0px 10px;
+      }
+    }
+    .social {
+      display: flex;
+    }
+  }
+  hr.solid {
+    width: 90%;
+    border-top: 3px solid #f6f2ee;
+  }
+}
